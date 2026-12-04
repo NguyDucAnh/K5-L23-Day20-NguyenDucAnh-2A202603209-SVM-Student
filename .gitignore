@@ -1,6 +1,7 @@
 # Dữ liệu: không commit clip thô / clip đã cắt
 data/*
 !data/README.md
+!data/pool.txt
 *.mp4
 *.mov
 *.avi
