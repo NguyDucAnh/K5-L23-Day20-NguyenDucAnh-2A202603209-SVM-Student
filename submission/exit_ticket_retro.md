@@ -41,5 +41,12 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 ## Retro nhóm (3 điểm)
 
 1. Bước nào trong quy trình nhóm muốn giữ lại? Vì sao?
+   - Giữ bước **đo IAA v0 rồi triage bất đồng thành edge case trước khi sửa v1**.
+   - Nhờ bước này nhóm tách được 4 ca loại A (lỗi gán, rule đã rõ) khỏi 4 ca loại B (rule mơ hồ, cần CR). Vòng 2 chỉ sửa đúng chỗ sai, F1 micro trên `clip_086` tăng từ 0,87–0,98 lên 1,00 mà không phải đổi rule.
 2. Bước nào khiến nhóm mất thời gian hoặc bất đồng nhiều nhất? Nêu một tình huống cụ thể.
+   - Bước **thống nhất ngưỡng "đủ rõ" của R-TRK-4**.
+   - Tình huống: biển cấm đỗ `#3` trên `clip_086` f0–f18 chỉ khoảng 11×12 px. Bản `hieu` chờ tới f28 mới gán, nên F1 `traffic_sign` của cặp anh↔hieu chỉ còn 0,70 (FN 19). Nhóm phải mở lại từng frame để chốt và gửi CR-209-01.
 3. Lần sau nhóm sẽ đổi việc gì và ai sẽ phụ trách?
+   - Đưa **ngưỡng đo được** (kích thước px tối thiểu, tỷ lệ đoạn bị che của polyline) vào guideline v0 trước khi gán. Người phụ trách: A (zenlylove, guideline owner).
+   - Xin XML pre-label từ Coach ngay đầu buổi để review `clip_084` không bị dồn cuối. Người phụ trách: E (DoThiKimOanhB22DCCN606).
+

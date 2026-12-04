@@ -66,4 +66,4 @@ Chép số liệu vào memo 5 dòng (templates/decision.md). Rủi ro còn lại
 - `209_clip_198_duong.xml` · `43ba6734344f651a949ea6eb72845a3bf80ff9ca08baa184360683cf24f455ff`
 - `209_clip_224_duong.xml` · `30335cac5aabbd63fde5b599d8fed2b0f252c99e59ceeed63e6e9f29b1d44b0a`
 - `209_clip_406_e.xml` · `7f2e77f2043a9557259ed03f33cddf430f5ca92ffe0ed179861a8355b4b57918`
-- `qc2_sheet.csv` · `49e4dd6430c8f3c51fd5b9443798ff07e11e46de601adf57ffa7747f9b1351a2`
+- `qc2_sheet.csv` · `3a34bc4a2ba1fa02fa30e3c18b18d2f13903b39d0d9e83a900cc2a7ac81ccf78`

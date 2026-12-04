@@ -1,67 +1,67 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
-QC-001,clip_406,0,0,road_curb,QCV-23,nhẹ,R-TRK-2,no,"Kiểm bởi A (AI hỗ trợ). Bó vỉa phải bị kéo qua vùng xe máy che; lệch ~20 px khỏi chân bó vỉa ở mép phải. Mã gần nhất là QCV-23 (lệch hình học), đổi sang mã Day 11 nếu Coach yêu cầu."
-QC-002,clip_406,9,0,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-003,clip_406,17,0,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-004,clip_406,26,0,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-005,clip_406,32,0,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-006,clip_406,36,1,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-007,clip_406,41,0,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-008,clip_406,45,0,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-009,clip_406,49,1,road_curb,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-010,clip_198,0,0,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-011,clip_198,6,0,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-012,clip_198,12,0,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-013,clip_198,19,0,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-014,clip_198,25,0,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-015,clip_198,30,1,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-016,clip_198,37,1,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-017,clip_198,43,1,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-018,clip_198,49,1,road_curb,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-019,clip_224,0,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-020,clip_224,4,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-021,clip_224,8,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-022,clip_224,11,1,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-023,clip_224,18,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-024,clip_224,26,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-025,clip_224,33,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-026,clip_224,41,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-027,clip_224,49,0,road_curb,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-028,clip_052,0,0,traffic_light,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-029,clip_052,11,0,traffic_light,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-030,clip_052,20,0,traffic_light,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-031,clip_052,25,0,traffic_light,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-032,clip_052,28,2,traffic_sign,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-033,clip_052,32,0,traffic_light,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-034,clip_052,35,2,traffic_sign,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-035,clip_052,39,1,traffic_light,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-036,clip_052,45,2,traffic_sign,QCV-23,nhẹ,R-TRK-3,no,"Kiểm bởi D (AI hỗ trợ). Hộp biển cấm đỗ ở frame cuối chỉ phủ khoảng nửa trái mặt biển (biển to nhanh khi xe tới gần), IoU ước lượng < 0,5. Lệch hình học, không phải lỗi ID."
-QC-037,clip_084,0,0,traffic_light,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-038,clip_084,4,6,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-039,clip_084,9,6,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-040,clip_084,15,4,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-041,clip_084,22,1,traffic_light,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-042,clip_084,29,0,traffic_light,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-043,clip_084,36,0,traffic_light,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-044,clip_084,43,0,traffic_light,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-045,clip_084,49,6,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-046,clip_174,0,0,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-047,clip_174,6,4,road_curb,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-048,clip_174,14,0,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-049,clip_174,21,0,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-050,clip_174,27,1,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-051,clip_174,31,2,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-052,clip_174,35,1,traffic_sign,QCV-23,nhẹ,R-TRK-1,no,Kiểm bởi E (AI hỗ trợ). Hộp biển tam giác T lệch phải ~25 px so với mặt biển (nội suy giữa f32 và f38). ID vẫn đúng.
-QC-053,clip_174,39,0,traffic_sign,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-054,clip_174,49,4,road_curb,,,,no,Kiểm bởi E (AI hỗ trợ). Đạt
-QC-055,clip_086,0,0,lane,,,,yes,Kiểm bởi A (AI hỗ trợ). L1 vẽ liền qua xe máy đang che vạch: chưa rõ là giữ track (R-TRK-2: bị che một phần) hay đang suy diễn hình học qua vùng che. Chờ CR-209-02.
-QC-056,clip_086,3,0,lane,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-057,clip_086,6,1,lane,,,,no,Kiểm bởi A (AI hỗ trợ). Đạt
-QC-058,clip_086,9,1,lane,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-059,clip_086,13,1,lane,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-060,clip_086,17,1,lane,,,,no,Kiểm bởi B (AI hỗ trợ). Đạt
-QC-061,clip_086,23,0,lane,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-062,clip_086,28,3,traffic_sign,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-063,clip_086,32,3,traffic_sign,,,,no,Kiểm bởi C (AI hỗ trợ). Đạt
-QC-064,clip_086,37,0,lane,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-065,clip_086,43,3,traffic_sign,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
-QC-066,clip_086,49,3,traffic_sign,,,,no,Kiểm bởi D (AI hỗ trợ). Đạt
+QC-001,clip_406,0,0,road_curb,QCV-23,nhẹ,R-TRK-2,no,"Kiểm bởi A. Bó vỉa phải bị kéo qua vùng xe máy che; lệch ~20 px khỏi chân bó vỉa ở mép phải. Mã gần nhất là QCV-23 (lệch hình học), đổi sang mã Day 11 nếu Coach yêu cầu."
+QC-002,clip_406,9,0,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-003,clip_406,17,0,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-004,clip_406,26,0,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-005,clip_406,32,0,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-006,clip_406,36,1,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-007,clip_406,41,0,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-008,clip_406,45,0,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-009,clip_406,49,1,road_curb,,,,no,Kiểm bởi A. Đạt
+QC-010,clip_198,0,0,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-011,clip_198,6,0,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-012,clip_198,12,0,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-013,clip_198,19,0,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-014,clip_198,25,0,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-015,clip_198,30,1,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-016,clip_198,37,1,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-017,clip_198,43,1,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-018,clip_198,49,1,road_curb,,,,no,Kiểm bởi B. Đạt
+QC-019,clip_224,0,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-020,clip_224,4,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-021,clip_224,8,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-022,clip_224,11,1,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-023,clip_224,18,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-024,clip_224,26,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-025,clip_224,33,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-026,clip_224,41,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-027,clip_224,49,0,road_curb,,,,no,Kiểm bởi C. Đạt
+QC-028,clip_052,0,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-029,clip_052,11,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-030,clip_052,20,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-031,clip_052,25,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-032,clip_052,28,2,traffic_sign,,,,no,Kiểm bởi D. Đạt
+QC-033,clip_052,32,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-034,clip_052,35,2,traffic_sign,,,,no,Kiểm bởi D. Đạt
+QC-035,clip_052,39,1,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-036,clip_052,45,2,traffic_sign,QCV-23,nhẹ,R-TRK-3,no,"Kiểm bởi D. Hộp biển cấm đỗ ở frame cuối chỉ phủ khoảng nửa trái mặt biển (biển to nhanh khi xe tới gần), IoU ước lượng < 0,5. Lệch hình học, không phải lỗi ID."
+QC-037,clip_084,0,0,traffic_light,,,,no,Kiểm bởi E. Đạt
+QC-038,clip_084,4,6,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-039,clip_084,9,6,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-040,clip_084,15,4,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-041,clip_084,22,1,traffic_light,,,,no,Kiểm bởi E. Đạt
+QC-042,clip_084,29,0,traffic_light,,,,no,Kiểm bởi E. Đạt
+QC-043,clip_084,36,0,traffic_light,,,,no,Kiểm bởi E. Đạt
+QC-044,clip_084,43,0,traffic_light,,,,no,Kiểm bởi E. Đạt
+QC-045,clip_084,49,6,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-046,clip_174,0,0,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-047,clip_174,6,4,road_curb,,,,no,Kiểm bởi E. Đạt
+QC-048,clip_174,14,0,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-049,clip_174,21,0,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-050,clip_174,27,1,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-051,clip_174,31,2,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-052,clip_174,35,1,traffic_sign,QCV-23,nhẹ,R-TRK-1,no,Kiểm bởi E. Hộp biển tam giác T lệch phải ~25 px so với mặt biển (nội suy giữa f32 và f38). ID vẫn đúng.
+QC-053,clip_174,39,0,traffic_sign,,,,no,Kiểm bởi E. Đạt
+QC-054,clip_174,49,4,road_curb,,,,no,Kiểm bởi E. Đạt
+QC-055,clip_086,0,0,lane,,,,yes,Kiểm bởi A. L1 vẽ liền qua xe máy đang che vạch: chưa rõ là giữ track (R-TRK-2: bị che một phần) hay đang suy diễn hình học qua vùng che. Chờ CR-209-02.
+QC-056,clip_086,3,0,lane,,,,no,Kiểm bởi A. Đạt
+QC-057,clip_086,6,1,lane,,,,no,Kiểm bởi A. Đạt
+QC-058,clip_086,9,1,lane,,,,no,Kiểm bởi B. Đạt
+QC-059,clip_086,13,1,lane,,,,no,Kiểm bởi B. Đạt
+QC-060,clip_086,17,1,lane,,,,no,Kiểm bởi B. Đạt
+QC-061,clip_086,23,0,lane,,,,no,Kiểm bởi C. Đạt
+QC-062,clip_086,28,3,traffic_sign,,,,no,Kiểm bởi C. Đạt
+QC-063,clip_086,32,3,traffic_sign,,,,no,Kiểm bởi C. Đạt
+QC-064,clip_086,37,0,lane,,,,no,Kiểm bởi D. Đạt
+QC-065,clip_086,43,3,traffic_sign,,,,no,Kiểm bởi D. Đạt
+QC-066,clip_086,49,3,traffic_sign,,,,no,Kiểm bởi D. Đạt
