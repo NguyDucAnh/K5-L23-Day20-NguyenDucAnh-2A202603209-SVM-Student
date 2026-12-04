@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+    <id>205201</id>
+    <source>clip_052.mp4</source>
+    <created>2026-12-04 17:30:00.000000+07:00</created>
+      <name>209_clip_052_hieu</name>
+      <size>50</size>
+      <mode>interpolation</mode>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" z_order="0" xtl="796.00" ytl="379.00" xbr="804.00" ybr="395.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" z_order="0" xtl="797.20" ytl="379.70" xbr="805.40" ybr="395.80">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" z_order="0" xtl="798.40" ytl="380.40" xbr="806.80" ybr="396.60">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" z_order="0" xtl="799.60" ytl="381.10" xbr="808.20" ybr="397.40">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" z_order="0" xtl="800.80" ytl="381.80" xbr="809.60" ybr="398.20">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" z_order="0" xtl="802.00" ytl="382.50" xbr="811.00" ybr="399.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" z_order="0" xtl="803.20" ytl="383.20" xbr="812.40" ybr="399.80">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" z_order="0" xtl="804.40" ytl="383.90" xbr="813.80" ybr="400.60">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" z_order="0" xtl="801.40" ytl="385.20" xbr="811.00" ybr="402.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" z_order="0" xtl="804.00" ytl="385.80" xbr="813.80" ybr="402.80">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" z_order="0" xtl="808.00" ytl="386.00" xbr="818.00" ybr="403.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" z_order="0" xtl="811.70" ytl="384.60" xbr="821.80" ybr="402.30">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" z_order="0" xtl="815.40" ytl="382.70" xbr="825.60" ybr="401.20">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" z_order="0" xtl="816.60" ytl="379.80" xbr="826.90" ybr="399.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" z_order="0" xtl="820.30" ytl="375.80" xbr="830.70" ybr="395.80">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" z_order="0" xtl="823.50" ytl="373.40" xbr="834.00" ybr="394.20">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" z_order="0" xtl="826.80" ytl="369.50" xbr="837.20" ybr="391.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" z_order="0" xtl="830.00" ytl="366.60" xbr="840.50" ybr="388.80">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" z_order="0" xtl="834.20" ytl="363.70" xbr="844.80" ybr="386.70">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" z_order="0" xtl="838.40" ytl="360.20" xbr="849.10" ybr="384.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="20" outside="0" occluded="0" keyframe="1" z_order="0" xtl="841.60" ytl="357.80" xbr="852.40" ybr="382.30">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="21" outside="0" occluded="0" keyframe="1" z_order="0" xtl="845.80" ytl="355.40" xbr="856.70" ybr="380.70">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="22" outside="0" occluded="0" keyframe="1" z_order="0" xtl="850.00" ytl="354.00" xbr="861.00" ybr="380.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="23" outside="0" occluded="0" keyframe="1" z_order="0" xtl="853.60" ytl="349.80" xbr="864.90" ybr="377.40">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="24" outside="0" occluded="0" keyframe="1" z_order="0" xtl="859.20" ytl="347.00" xbr="870.80" ybr="376.20">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="25" outside="0" occluded="0" keyframe="1" z_order="0" xtl="865.90" ytl="344.80" xbr="877.60" ybr="375.60">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="26" outside="0" occluded="0" keyframe="1" z_order="0" xtl="870.00" ytl="340.50" xbr="882.00" ybr="373.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="27" outside="0" occluded="0" keyframe="1" z_order="0" xtl="876.10" ytl="338.20" xbr="888.40" ybr="372.40">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="28" outside="0" occluded="0" keyframe="1" z_order="0" xtl="882.80" ytl="334.50" xbr="895.20" ybr="370.20">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="29" outside="0" occluded="0" keyframe="1" z_order="0" xtl="889.40" ytl="332.80" xbr="902.10" ybr="370.10">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="30" outside="0" occluded="0" keyframe="1" z_order="0" xtl="896.00" ytl="331.00" xbr="909.00" ybr="370.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="31" outside="0" occluded="0" keyframe="1" z_order="0" xtl="904.70" ytl="325.00" xbr="919.20" ybr="367.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="32" outside="0" occluded="0" keyframe="1" z_order="0" xtl="912.30" ytl="320.00" xbr="928.30" ybr="365.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="33" outside="0" occluded="0" keyframe="1" z_order="0" xtl="924.50" ytl="314.00" xbr="942.00" ybr="362.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="34" outside="0" occluded="0" keyframe="1" z_order="0" xtl="936.70" ytl="309.00" xbr="955.70" ybr="360.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="35" outside="0" occluded="0" keyframe="1" z_order="0" xtl="948.30" ytl="302.50" xbr="968.80" ybr="356.50">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="36" outside="0" occluded="0" keyframe="1" z_order="0" xtl="963.00" ytl="296.00" xbr="985.00" ybr="353.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="37" outside="0" occluded="0" keyframe="1" z_order="0" xtl="978.60" ytl="287.10" xbr="1004.60" ybr="349.60">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="38" outside="0" occluded="0" keyframe="1" z_order="0" xtl="998.20" ytl="276.80" xbr="1028.20" ybr="344.80">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="39" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1023.90" ytl="265.40" xbr="1057.90" ybr="338.90">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="40" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1057.00" ytl="252.00" xbr="1095.00" ybr="331.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="41" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1100.00" ytl="240.00" xbr="1142.00" ybr="322.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="42" outside="1" occluded="0" keyframe="1" z_order="0" xtl="1100.00" ytl="240.00" xbr="1142.00" ybr="322.00">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_light" source="manual">
+    <box frame="24" outside="0" occluded="0" keyframe="1" z_order="0" xtl="859.00" ytl="388.00" xbr="867.00" ybr="406.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="25" outside="0" occluded="0" keyframe="1" z_order="0" xtl="865.10" ytl="387.70" xbr="873.20" ybr="406.20">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="26" outside="0" occluded="0" keyframe="1" z_order="0" xtl="871.20" ytl="387.30" xbr="879.50" ybr="406.30">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="27" outside="0" occluded="0" keyframe="1" z_order="0" xtl="875.20" ytl="388.00" xbr="883.80" ybr="407.50">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="28" outside="0" occluded="0" keyframe="1" z_order="0" xtl="883.30" ytl="387.70" xbr="892.00" ybr="407.70">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="29" outside="0" occluded="0" keyframe="1" z_order="0" xtl="890.40" ytl="387.30" xbr="899.20" ybr="407.80">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="30" outside="0" occluded="0" keyframe="1" z_order="0" xtl="898.50" ytl="387.00" xbr="907.50" ybr="408.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="31" outside="0" occluded="0" keyframe="1" z_order="0" xtl="905.60" ytl="386.70" xbr="914.80" ybr="408.20">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="32" outside="0" occluded="0" keyframe="1" z_order="0" xtl="915.70" ytl="386.30" xbr="925.00" ybr="408.30">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="33" outside="0" occluded="0" keyframe="1" z_order="0" xtl="926.80" ytl="387.00" xbr="936.20" ybr="409.50">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="34" outside="0" occluded="0" keyframe="1" z_order="0" xtl="939.80" ytl="387.70" xbr="949.50" ybr="410.70">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="35" outside="0" occluded="0" keyframe="1" z_order="0" xtl="953.90" ytl="387.30" xbr="963.80" ybr="410.80">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="36" outside="0" occluded="0" keyframe="1" z_order="0" xtl="970.00" ytl="388.00" xbr="980.00" ybr="412.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="37" outside="0" occluded="0" keyframe="1" z_order="0" xtl="995.20" ytl="387.20" xbr="1006.80" ybr="414.50">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="38" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1020.50" ytl="386.50" xbr="1033.50" ybr="417.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="39" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1045.80" ytl="385.80" xbr="1060.20" ybr="419.50">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="40" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1071.00" ytl="385.00" xbr="1087.00" ybr="422.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="41" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1110.00" ytl="384.00" xbr="1128.00" ybr="428.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+    <box frame="42" outside="1" occluded="0" keyframe="1" z_order="0" xtl="1110.00" ytl="384.00" xbr="1128.00" ybr="428.00">
+      <attribute name="type">pedestrian</attribute>
+      <attribute name="color">green</attribute>
+    </box>
+  </track>
+  <track id="2" label="traffic_sign" source="manual">
+    <box frame="18" outside="0" occluded="0" keyframe="1" z_order="0" xtl="828.00" ytl="372.00" xbr="844.00" ybr="388.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" z_order="0" xtl="831.70" ytl="370.10" xbr="848.10" ybr="386.50">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="20" outside="0" occluded="0" keyframe="1" z_order="0" xtl="836.30" ytl="368.20" xbr="853.20" ybr="385.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="21" outside="0" occluded="0" keyframe="1" z_order="0" xtl="840.50" ytl="366.80" xbr="857.80" ybr="384.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="22" outside="0" occluded="0" keyframe="1" z_order="0" xtl="844.20" ytl="365.80" xbr="861.80" ybr="383.50">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="23" outside="0" occluded="0" keyframe="1" z_order="0" xtl="847.30" ytl="363.40" xbr="865.40" ybr="381.50">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="24" outside="0" occluded="0" keyframe="1" z_order="0" xtl="851.00" ytl="362.50" xbr="869.50" ybr="381.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="25" outside="0" occluded="0" keyframe="1" z_order="0" xtl="854.70" ytl="362.60" xbr="873.60" ybr="381.50">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="26" outside="0" occluded="0" keyframe="1" z_order="0" xtl="857.30" ytl="360.70" xbr="876.70" ybr="380.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="27" outside="0" occluded="0" keyframe="1" z_order="0" xtl="862.50" ytl="361.20" xbr="882.20" ybr="381.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="28" outside="0" occluded="0" keyframe="1" z_order="0" xtl="866.70" ytl="357.80" xbr="886.80" ybr="378.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="29" outside="0" occluded="0" keyframe="1" z_order="0" xtl="868.30" ytl="350.90" xbr="888.90" ybr="371.50">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="30" outside="0" occluded="0" keyframe="1" z_order="0" xtl="873.00" ytl="351.00" xbr="894.00" ybr="372.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="31" outside="0" occluded="0" keyframe="1" z_order="0" xtl="877.40" ytl="349.20" xbr="899.60" ybr="371.40">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="32" outside="0" occluded="0" keyframe="1" z_order="0" xtl="881.80" ytl="346.50" xbr="905.20" ybr="369.80">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="33" outside="0" occluded="0" keyframe="1" z_order="0" xtl="887.20" ytl="343.80" xbr="911.80" ybr="368.20">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="34" outside="0" occluded="0" keyframe="1" z_order="0" xtl="894.70" ytl="342.00" xbr="920.30" ybr="367.70">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="35" outside="0" occluded="0" keyframe="1" z_order="0" xtl="901.60" ytl="338.80" xbr="928.40" ybr="365.60">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="36" outside="0" occluded="0" keyframe="1" z_order="0" xtl="909.00" ytl="336.00" xbr="937.00" ybr="364.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="37" outside="0" occluded="0" keyframe="1" z_order="0" xtl="916.00" ytl="332.50" xbr="946.80" ybr="362.20">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="38" outside="0" occluded="0" keyframe="1" z_order="0" xtl="924.50" ytl="328.50" xbr="958.00" ybr="360.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="39" outside="0" occluded="0" keyframe="1" z_order="0" xtl="934.00" ytl="324.50" xbr="970.20" ybr="357.80">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="40" outside="0" occluded="0" keyframe="1" z_order="0" xtl="945.00" ytl="318.00" xbr="984.00" ybr="353.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="41" outside="0" occluded="0" keyframe="1" z_order="0" xtl="956.40" ytl="312.60" xbr="996.40" ybr="349.40">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="42" outside="0" occluded="0" keyframe="1" z_order="0" xtl="968.80" ytl="306.20" xbr="1009.80" ybr="344.80">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="43" outside="0" occluded="0" keyframe="1" z_order="0" xtl="990.10" ytl="298.90" xbr="1032.10" ybr="339.10">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="44" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1015.00" ytl="288.00" xbr="1058.00" ybr="330.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="45" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1042.00" ytl="268.00" xbr="1088.00" ybr="312.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="46" outside="1" occluded="0" keyframe="1" z_order="0" xtl="1042.00" ytl="268.00" xbr="1088.00" ybr="312.00">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </track>
+</annotations>

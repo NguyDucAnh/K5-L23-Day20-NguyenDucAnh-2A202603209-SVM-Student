@@ -1,1 +1,10 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-209-01,clip_086,0-18,"#3 traffic_sign (biển cấm đỗ) chỉ ~11×12 px ở f0–f18; v0: anh/d gán từ f0, hieu chỉ gán từ f28","gán từ f0 khi đọc được viền đỏ nền xanh / chờ biển ≥ 15 px",A,R-TRK-4,CR-209-01,đã sửa ở v1 (hieu bổ sung f0–f18)
+EC-209-02,clip_086,0-8,"#2 road_curb bên phải bị xe đẩy hàng và xe máy che một phần; v0 hieu bỏ qua cả track","gán + occluded / không gán",A,R-TRK-2,,đã sửa ở v1 (hieu bổ sung)
+EC-209-03,clip_086,36-40,"#1 lane R1 (trắng đứt) không còn thấy nét sơn sau f35; v0 d kéo thêm 5 frame","kết thúc tại f35 / kéo tới f40 (occluded)",A,R-TRK-2,,đã sửa ở v1 (d kết thúc tại f35)
+EC-209-04,clip_086,0,"#0 lane L1 (vàng liền) đi dưới xe máy phía trước; polyline vẽ liền qua vùng xe che","1 polyline liền + occluded / cắt polyline tại mép xe",B,R-TRK-2,CR-209-02,chờ duyệt (QC-055 ambiguous_pending=yes)
+EC-209-05,clip_084,0-10,"#3 traffic_light ở cột phải: 3 bóng đều không sáng (có thể là mặt cho hướng khác); gán color=unknown","unknown / off / không gán",B,R-LIGHT-1,CR-209-03,chờ duyệt
+EC-209-06,clip_084,4-16,"Bảng đếm ngược đỏ (số 96) cạnh đầu đèn #2 ở cột phải: không phải đầu đèn nên không gán","không gán / gán traffic_light beacon",C,R-LIGHT-1,CR-209-03,chờ duyệt
+EC-209-07,clip_174,0-6,"Bảng đỏ 'Khu vực ... CẤM ... lấn chiếm' trên giá sắt ở lề phải: bảng hành chính, không phải biển báo giao thông nên không gán","không gán / traffic_sign group=other",B,R-TRK-4,CR-209-04,chờ duyệt
+EC-209-08,clip_174,11-27,"#4 road_curb bên phải bị xe tải và xe con che hoàn toàn rồi xuất hiện lại; giữ cùng ID với outside ở giữa, check_tracks báo ứng viên QCV-24","cùng ID + outside / ID mới / occluded suốt đoạn",B,R-TRK-2,CR-209-02,chờ duyệt
+EC-209-09,clip_084,9-15,"#2 traffic_light trôi 22–29 px/frame ra mép phải khi xe ôm cua; check_tracks báo ứng viên QCV-21 nhưng mở ảnh thấy đúng một đầu đèn","giữ ID / tách track",A,R-TRK-1,,đã xác minh không phải lỗi
