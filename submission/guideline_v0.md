@@ -32,11 +32,11 @@ Dựa trên `submission/session.md` và `submission/clip_metadata.csv`, 4 lớp 
 
 | Rule ID | Ví dụ dương — đúng rule (`clip`, `frame`, `#track`) | Ví dụ âm — vi phạm rule (`clip`, `frame`, `#track`) |
 |---|---|---|
-| `R-TRK-1` | [điền sau gán thử 3 frame trên CVAT] | [điền sau gán thử 3 frame trên CVAT] |
-| `R-TRK-2` | [điền sau gán thử 3 frame trên CVAT] | [điền sau gán thử 3 frame trên CVAT] |
-| `R-TRK-3` | [điền sau gán thử 3 frame trên CVAT] | [điền sau gán thử 3 frame trên CVAT] |
-| `R-TRK-4` | [điền sau gán thử 3 frame trên CVAT] | [điền sau gán thử 3 frame trên CVAT] |
-| `R-LIGHT-1` | [điền sau gán thử 3 frame trên CVAT] | [điền sau gán thử 3 frame trên CVAT] |
+| `R-TRK-1` | `clip_084` f9–f15 `#2`: đèn đỏ trôi 22–29 px/frame ra mép phải, vẫn giữ 1 ID | Chưa gặp: 0 ID switch / 136 track-frame trên `clip_086` ở cả v0 và v1 |
+| `R-TRK-2` | `clip_174` f28–f38 `#2`: biển người đi bộ bị xe van che nửa dưới, giữ ID và bật `occluded` | `clip_086` f36–f40 `#1` (bản v0 của `d`): R1 kéo qua đoạn không còn thấy nét sơn |
+| `R-TRK-3` | `clip_084` f15 `#2`: kết thúc tại frame cuối còn thấy, `outside` từ f16 | Chưa gặp trong 66 nhãn QC |
+| `R-TRK-4` | `clip_086` f0 `#3`: biển cấm đỗ 11×12 px đọc được viền đỏ nền xanh → tạo track | `clip_086` f0–f27 `#3` (bản v0 của `hieu`): chờ tới f28 mới tạo track |
+| `R-LIGHT-1` | `clip_084` f0–f49 `#0`, `#1`: xanh suốt clip, 0 flicker | Chưa gặp: flicker = 0 ở cả 3 bản overlap |
 
 - Sau khi gán thử 3 frame trên CVAT, ghi tối thiểu 3 ca thực tế đầu tiên vào `submission/edge_cases.csv` (kèm clip, frame, `#track_id`, Rule ID).
 - Sau khi chốt v0, mọi đề xuất đổi quy tắc phải gửi qua `submission/cr_form.csv`; chỉ áp dụng CR **đã duyệt** vào `guideline_v1` và `submission/changelog.md`. Không tự bịa số liệu IAA/QC khi chưa chạy script trên export thật.
