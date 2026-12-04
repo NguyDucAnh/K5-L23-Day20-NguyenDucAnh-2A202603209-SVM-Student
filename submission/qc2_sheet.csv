@@ -1,1 +1,13 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC-028,clip_052,0,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-029,clip_052,11,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-030,clip_052,20,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-031,clip_052,25,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-032,clip_052,28,2,traffic_sign,,,,no,Kiểm bởi D. Đạt
+QC-033,clip_052,32,0,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-034,clip_052,35,2,traffic_sign,,,,no,Kiểm bởi D. Đạt
+QC-035,clip_052,39,1,traffic_light,,,,no,Kiểm bởi D. Đạt
+QC-036,clip_052,45,2,traffic_sign,QCV-23,nhẹ,R-TRK-3,no,"Kiểm bởi D. Hộp biển cấm đỗ ở frame cuối chỉ phủ khoảng nửa trái mặt biển (biển to nhanh khi xe tới gần), IoU ước lượng < 0,5. Lệch hình học, không phải lỗi ID."
+QC-064,clip_086,37,0,lane,,,,no,Kiểm bởi D. Đạt
+QC-065,clip_086,43,3,traffic_sign,,,,no,Kiểm bởi D. Đạt
+QC-066,clip_086,49,3,traffic_sign,,,,no,Kiểm bởi D. Đạt

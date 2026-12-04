@@ -1,0 +1,20 @@
+BÀN GIAO PHẦN D — NHÓM 209
+
+Đã nhập 3 XML từ gói D_Nappleee; không sửa hình học/thuộc tính nhãn. Bản gốc và ZIP nằm trong data/import_backups/, ngoài gói nộp. Đã chạy scrub trên bản sao nộp.
+
+submission/cvat_export/v0/209_clip_086_d.xml: 50 frame; 4 track; 141 track-frame; lớp: {'lane': 2, 'road_curb': 1, 'traffic_sign': 1}.
+submission/cvat_export/v1/209_clip_086_d.xml: 50 frame; 4 track; 136 track-frame; lớp: {'lane': 2, 'road_curb': 1, 'traffic_sign': 1}.
+submission/cvat_export/v1/209_clip_174_d.xml: 50 frame; 5 track; 157 track-frame; lớp: {'traffic_sign': 3, 'road_curb': 2}.
+
+Kiểm track v1: clip_086 có 0 ứng viên; clip_174 có 1 ứng viên QCV-24 tại track #4, f11–f27. Đây chưa phải lỗi xác nhận; mở CVAT kiểm che khuất/lifecycle theo R-TRK-2. Không tự sửa guideline theo thông báo checker.
+
+QC: đã nhập nguyên 12 dòng do D cung cấp (9 clip_052, 3 clip_086), gồm 1 dòng lỗi nhẹ được người gửi ghi. Chưa xác minh nhãn QC vì thiếu clip_052 v1 và clip_086 team-gold. 12 dòng chỉ là 12/60 số dòng cần tối thiểu; chưa phải 12 nhãn hợp lệ đã xác nhận. Dòng QC-036 dùng QCV-23 nhưng mô tả IoU ước lượng; reviewer cần kiểm tiêu chí geometry jump >10 px và Rule ID R-TRK-3 trước khi chốt, không tự thay mã hoặc bịa phép đo.
+
+Còn cần phần nhóm: XML overlap v0/v1 của B và C; 5 clip riêng clip_052, clip_084, clip_198, clip_224, clip_406; 1 team-gold của clip_086; 2 XML pre-label clip_084; IAA và gold report từ đủ XML; QC đủ ít nhất 60 nhãn hợp lệ; ít nhất 5 edge case và 3 CR thực tế (ít nhất 1 được duyệt); guideline_v1.pdf, present.pdf 5 slide; memo và exit ticket/retro do người làm bài hoàn thiện.
+
+Chưa tạo IAA/gold report hoặc quyết định Release/Hold/Rework vì thiếu dữ liệu đầu vào; không lấy v0 và v1 của D làm 2 annotator độc lập.
+Chưa điền tự chấm/retro, CR hoặc kết quả duyệt thay người làm bài. GitHub D/E và level học trong TEAM.md vẫn cần xác nhận.
+Kiểm cấu trúc theo session.md: 10 vấn đề; chi tiết out/submission_audit_D.txt. Chưa chạy session verify --submission bằng session code vì chưa được cung cấp; không đoán mã.
+Lệnh hoàn tất sau khi nhận đủ dữ liệu (PowerShell):
+$sessionCode = Read-Host 'Mã phiên'
+py -X utf8 -m svmlab.session verify --team 209 --code $sessionCode --pool data/pool.txt --submission submission
