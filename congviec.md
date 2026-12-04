@@ -22,15 +22,20 @@ Tài liệu này giúp nhóm 5 người tổ chức bài lab theo đúng luồng
 | **D — Annotator 3** | Annotator vòng 1 và vòng 2 | Gán độc lập overlap clip và clip riêng theo `session.md`; lưu XML v0/v1; ghi ví dụ bất đồng/ca khó. |
 | **E — Reviewer và QA** | Pre-label reviewer / gold adjudicator / QA | Review nguồn pre-label Coach cấp; kiểm chéo; tạo team-gold sau khi các bản v1 độc lập đã được lưu; tổ chức lấy mẫu QC và chạy báo cáo Gold. Không tự duyệt nhãn mình đã tạo. |
 
-### Chia clip riêng
+### Bảng phân clip chính thức — Nhóm 209 (Phiên `b89154a4`, từ `submission/session.md`)
 
-Nhóm có **6 clip riêng** và **1 overlap clip**. B, C, D cùng gán độc lập overlap clip; clip riêng phân theo danh sách của `session.md`. Có thể tạm phân công clip riêng như sau để cân bằng:
+Nhóm có **1 overlap clip** (`clip_086`) và **6 clip riêng bắt buộc** (`clip_052`, `clip_084`, `clip_174`, `clip_198`, `clip_224`, `clip_406`), cùng 2 clip stretch tùy chọn (`clip_164`, `clip_357`). B, C, D cùng gán độc lập overlap clip `clip_086` ở v0 và v1; E phân xử thành `209_clip_086_team-gold.xml`.
 
-- A: 2 clip riêng, ưu tiên clip không cần người này gán độc lập overlap.
-- B: 1 clip riêng.
-- C: 1 clip riêng.
-- D: 1 clip riêng.
-- E: 1 clip riêng.
+| Thành viên | Clip overlap | Clip riêng được phân | Phần việc chính |
+|---|---|---|---|
+| **A** | — | `clip_198` (`dusk`, `road_curb`), `clip_224` (`day`, `road_curb`) | Gán 2 clip riêng; điều phối guideline v0/v1, CR, changelog, hồ sơ; kiểm chéo `clip_406` ở Task 6 nếu C không kiểm. |
+| **B** | `clip_086` (`night`, `lane`) | `clip_084` (`night`, `traffic_light / traffic_sign`, 3 track gợi ý YOLOE-26s-seg) | Gán độc lập `clip_086` (v0/v1) và hoàn thiện `clip_084` (E review pre-label Task 2 trên `clip_084`, B gán lượt cuối). |
+| **C** | `clip_086` (`night`, `lane`) | `clip_052` (`day`, `traffic_light`, 1 track gợi ý YOLOE-26s-seg) | Gán độc lập `clip_086` (v0/v1) và `clip_052`; có thể kiểm chéo `clip_406` ở Task 6. |
+| **D** | `clip_086` (`night`, `lane`) | `clip_174` (`day`, `road_curb / traffic_sign`, 2 track gợi ý) | Gán độc lập `clip_086` (v0/v1) và `clip_174`. |
+| **E** | Phân xử `209_clip_086_team-gold.xml` | `clip_406` (`day`, `road_curb`) | Review pre-label `clip_084` (Task 2); tạo `209_clip_086_team-gold.xml` sau khi B, C, D lưu v1; gán `clip_406` (A hoặc C kiểm chéo ở Task 6 để E không tự duyệt nhãn mình tạo); tổ chức QC và báo cáo Gold. |
+
+- **Stretch (tùy chọn, không tính điểm):** `clip_164`, `clip_357`.
+- **Gợi ý phạm vi lớp cho Task 1:** Theo `submission/clip_metadata.csv`, 4 lớp chính xuất hiện trên 7 clip bắt buộc của Nhóm 209 là `lane`, `road_curb`, `traffic_light`, `traffic_sign` (cả nhóm đối chiếu lại trên video thực tế khi chốt `guideline_v0`).
 
 Nếu `session.md` hoặc điều phối thực tế yêu cầu khác, ưu tiên danh sách clip được phân chính thức. Reviewer có thể review pre-label trên một clip riêng được giao; việc review không thay thế lượt gán cuối của annotator phụ trách clip.
 
@@ -50,14 +55,24 @@ Nếu `session.md` hoặc điều phối thực tế yêu cầu khác, ưu tiên
 
 ## 4. Đầu buổi: phân clip chính thức
 
-Chờ Coach thông báo session code. Thay `N03` bằng mã nhóm thật:
+Chờ Coach thông báo session code và chạy lệnh phân clip cho Nhóm **209** (không ghi mã phiên thô vào tài liệu công khai):
+
+**Windows (PowerShell)**
 
 ```powershell
 $sessionCode = Read-Host 'Mã phiên'
-py -m svmlab.session assign --team N03 --code $sessionCode --pool data/pool.txt --clips-dir data/clips --out submission/session.md
+py -m svmlab.session assign --team 209 --code $sessionCode --pool data/pool.txt --clips-dir data/clips --out submission/session.md
 ```
 
-Kiểm tra `submission/session.md` có overlap clip, 6 clip riêng và mã băm pool/session. Nếu báo lỗi thiếu hoặc thừa clip, đối chiếu `pool.txt` của Coach rồi xử lý theo hướng dẫn; không đoán hoặc dùng lại mã phiên khác.
+**macOS / Linux**
+
+```bash
+printf 'Mã phiên: '
+read -r session_code
+python3 -m svmlab.session assign --team 209 --code "$session_code" --pool data/pool.txt --clips-dir data/clips --out submission/session.md
+```
+
+Kiểm tra `submission/session.md` có overlap clip (`clip_086`), 6 clip riêng (`clip_052`, `clip_084`, `clip_174`, `clip_198`, `clip_224`, `clip_406`) và mã băm pool/session (`b89154a4`). Nếu báo lỗi thiếu hoặc thừa clip, đối chiếu `pool.txt` của Coach rồi xử lý theo hướng dẫn; không đoán hoặc dùng lại mã phiên khác.
 
 ## 5. Kế hoạch theo task
 
@@ -89,9 +104,9 @@ Kiểm tra `submission/session.md` có overlap clip, 6 clip riêng và mã băm 
 
 - Mỗi annotator có task độc lập trên overlap clip.
 - Export đúng **CVAT for video 1.1**, giữ đủ 50 frame, tắt Save images nếu có.
-- Đặt bí danh nhất quán ở v0 và v1, ví dụ `N03_clip_07_binh.xml`.
+- Đặt bí danh nhất quán (chữ thường, số hoặc dấu gạch ngang) ở v0 và v1, ví dụ `209_clip_086_b.xml`, `209_clip_086_c.xml`, `209_clip_086_d.xml` (thay `b`/`c`/`d` bằng bí danh đã chốt của từng người).
 - Lưu XML độc lập ở `submission/cvat_export/v0/` và `submission/cvat_export/v1/`.
-- Team-gold là một XML riêng, ví dụ `N03_clip_07_team-gold.xml`; không ghi đè XML độc lập.
+- Team-gold là một XML riêng, đặt tên `209_clip_086_team-gold.xml`; không ghi đè XML độc lập.
 - Ghi ID trong XML khi nêu ca, kèm tên file, lớp và frame, ví dụ `#3 traffic_sign f15`.
 - Chạy lệnh scrub theo `SUBMISSION.md` trên bản sao nộp bài để loại metadata cá nhân/nội bộ; giữ bản xuất gốc ở máy.
 
@@ -132,20 +147,37 @@ Ghi quyết định và số liệu làm căn cứ trong `submission/decision.md
 - [ ] Đã chạy selftest và lệnh verify theo `SUBMISSION.md`; sửa mọi lỗi verify rồi chạy lại.
 - [ ] Tất cả thành viên nộp cùng link fork public lên LMS theo hướng dẫn.
 
-## 8. Lệnh kiểm tra cuối trên Windows
+## 8. Lệnh kiểm tra cuối (Windows và macOS / Linux)
 
-Thay mã nhóm, session code và tên XML bằng thông tin của nhóm. Chạy các lệnh báo cáo cuối theo đúng thứ tự trong `SUBMISSION.md`:
+Thay bí danh `b`, `c`, `d` trong tên XML bằng bí danh thật của 3 annotator trên overlap clip `clip_086` (giữ nguyên cho cả v0 và v1). Chạy các lệnh báo cáo cuối theo đúng thứ tự trong `SUBMISSION.md`:
+
+**Windows (PowerShell)**
 
 ```powershell
 py scripts\selftest.py
 py -m svmlab.cvat_video scrub submission
-py -m svmlab.iaa_video submission/cvat_export/v0/N03_clip_07_an.xml submission/cvat_export/v0/N03_clip_07_binh.xml --v1 submission/cvat_export/v1/N03_clip_07_an.xml submission/cvat_export/v1/N03_clip_07_binh.xml --out submission/iaa_report.md
-py -m svmlab.gold_compare --gold submission/cvat_export/v1/N03_clip_07_team-gold.xml submission/cvat_export/v1/N03_clip_07_an.xml submission/cvat_export/v1/N03_clip_07_binh.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team N03 --session-report submission/session.md --out submission/gold_report.md
+py -m svmlab.iaa_video submission/cvat_export/v0/209_clip_086_b.xml submission/cvat_export/v0/209_clip_086_c.xml submission/cvat_export/v0/209_clip_086_d.xml --v1 submission/cvat_export/v1/209_clip_086_b.xml submission/cvat_export/v1/209_clip_086_c.xml submission/cvat_export/v1/209_clip_086_d.xml --out submission/iaa_report.md
+py -m svmlab.gold_compare --gold submission/cvat_export/v1/209_clip_086_team-gold.xml submission/cvat_export/v1/209_clip_086_b.xml submission/cvat_export/v1/209_clip_086_c.xml submission/cvat_export/v1/209_clip_086_d.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team 209 --session-report submission/session.md --out submission/gold_report.md
 ```
 
 ```powershell
 $sessionCode = Read-Host 'Mã phiên'
-py -m svmlab.session verify --team N03 --code $sessionCode --pool data/pool.txt --submission submission
+py -m svmlab.session verify --team 209 --code $sessionCode --pool data/pool.txt --submission submission
+```
+
+**macOS / Linux**
+
+```bash
+python3 scripts/selftest.py
+python3 -m svmlab.cvat_video scrub submission
+python3 -m svmlab.iaa_video submission/cvat_export/v0/209_clip_086_b.xml submission/cvat_export/v0/209_clip_086_c.xml submission/cvat_export/v0/209_clip_086_d.xml --v1 submission/cvat_export/v1/209_clip_086_b.xml submission/cvat_export/v1/209_clip_086_c.xml submission/cvat_export/v1/209_clip_086_d.xml --out submission/iaa_report.md
+python3 -m svmlab.gold_compare --gold submission/cvat_export/v1/209_clip_086_team-gold.xml submission/cvat_export/v1/209_clip_086_b.xml submission/cvat_export/v1/209_clip_086_c.xml submission/cvat_export/v1/209_clip_086_d.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team 209 --session-report submission/session.md --out submission/gold_report.md
+```
+
+```bash
+printf 'Mã phiên: '
+read -r session_code
+python3 -m svmlab.session verify --team 209 --code "$session_code" --pool data/pool.txt --submission submission
 ```
 
 Chỉ stage `TEAM.md` và `submission/`. Trước commit/push, kiểm tra danh sách file staged và xác nhận không chứa clip, thông tin cá nhân hay dữ liệu không được phép công khai.
