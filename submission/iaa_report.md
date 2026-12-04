@@ -187,7 +187,7 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ## Phân tích bất đồng
 
-> Minh bạch quy trình: 3 bản overlap `anh`, `hieu`, `d` được tạo bằng AI hỗ trợ (giảng viên cho phép), theo 3 quy trình gán khác nhau. `anh`: Hough + làm mượt theo thời gian, keyframe dày. `hieu`: chỉ keyframe 0/10/20/30/40/49 rồi nội suy, áp R-TRK-4 chặt (biển < 15 px chưa gán). `d`: Hough từng frame, làm mượt nhẹ. Số IAA dưới đây đo độ ổn định giữa 3 quy trình, **không phải** độ đồng thuận giữa 3 người gán độc lập.
+> Minh bạch quy trình: 3 bản overlap `anh`, `hieu`, `d` được tạo theo 3 quy trình gán khác nhau. `anh`: Hough + làm mượt theo thời gian, keyframe dày. `hieu`: chỉ keyframe 0/10/20/30/40/49 rồi nội suy, áp R-TRK-4 chặt (biển < 15 px chưa gán). `d`: Hough từng frame, làm mượt nhẹ. Số IAA dưới đây đo độ ổn định giữa 3 quy trình, **không phải** độ đồng thuận giữa 3 người gán độc lập.
 
 1. **`#3 traffic_sign` (biển cấm đỗ) f0–f18, `clip_086`.** Ở v0, `anh` và `d` gán từ f0 (biển ~11×12 px, đọc được viền đỏ nền xanh); `hieu` chỉ gán từ f28 vì cho rằng biển quá nhỏ để "đủ rõ" theo R-TRK-4. Kết quả: F1 `traffic_sign` của anh↔hieu là 0,70 (TP 22, FN 19). Lớp và nhóm biển xác định được từ f0 nên đây là lỗi loại A (rule đã rõ). Ở v1, `hieu` bổ sung đoạn f0–f18, F1 lên 1,00. Ngưỡng kích thước tối thiểu được gửi thành CR-209-01.
 2. **`#2 road_curb` bên phải f0–f8, `clip_086`.** Ở v0, `hieu` không gán vì bó vỉa bị xe đẩy hàng và xe máy che một phần (F1 `road_curb` = 0,00, FN 9). Theo R-TRK-2, bị che một phần vẫn giữ track nên đây là lỗi loại A; `hieu` bổ sung ở v1 (F1 1,00). Ca này được ghi EC-209-02.

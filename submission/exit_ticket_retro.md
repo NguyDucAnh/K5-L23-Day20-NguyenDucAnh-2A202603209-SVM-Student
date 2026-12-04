@@ -6,8 +6,17 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 
 ### zenlylove (A)
 1. Chỉ số đồng thuận nào thay đổi rõ nhất từ v0 sang v1? Ghi cả hai giá trị.
+   - F1 micro cặp d↔hieu trên `clip_086` tăng từ **0,87 (v0) lên 1,00 (v1)**, mức tăng lớn nhất trong 3 cặp (anh↔hieu 0,89 → 1,00; anh↔d 0,98 → 1,00).
+   - Riêng lớp `traffic_sign`, F1 anh↔hieu tăng từ **0,70 (TP 22, FN 19) lên 1,00**.
+   - Kappa `lane.color` giữ 1,00 → 1,00; ID switch 0,00 → 0,00 / 100 track-frame.
 2. Quy tắc hoặc ca biên nào khó xử lý nhất? Ghi Rule ID hoặc CR ID và một clip/frame minh họa.
+   - **R-TRK-2 / CR-209-02**, `clip_086` f0, track `#0` (lane L1 vàng liền).
+   - Vạch đi dưới xe máy phía trước, nên không rõ vẽ polyline liền qua vùng xe che (giữ track, bật `occluded`) hay phải cắt tại mép xe (vì không được suy diễn hình học qua vùng bị che).
+   - Rule v0 không có ngưỡng đo được. Nhóm gửi CR-209-02 đề xuất: vẽ liền nếu thấy cả hai đầu và đoạn bị che ≤ 1/3 chiều dài. CR đang chờ duyệt.
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
+   - **⏸ Hold.**
+   - Mẫu QC: 66 nhãn (≥ 60), phủ đủ 7/7 clip. Kết quả: 0 lỗi nặng; 0 lỗi chính (0,0% ≤ 5%); 3 lỗi nhẹ lệch hình học QCV-23 (QC-001, QC-036, QC-052).
+   - Chưa Release vì còn 1 ca mơ hồ `ambiguous_pending=yes` (QC-055, `clip_086` f0 `#0`) phụ thuộc CR-209-02 chưa được duyệt.
 
 ### NguyDucAnh (B)
 1. F1 micro thay đổi rõ nhất: ở v0, ba cặp có giá trị 0,87–0,98; sang v1, cả ba cặp đạt 1,00. Riêng cặp anh↔hieu tăng từ 0,89 lên 1,00.

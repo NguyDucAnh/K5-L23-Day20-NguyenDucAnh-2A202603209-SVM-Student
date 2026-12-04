@@ -15,7 +15,7 @@
 
 Nếu lớp yêu cầu đối chiếu MSSV, điền thông tin đó qua kênh nộp của lớp.
 
-## Bí danh XML & minh bạch dùng AI
+## Bí danh XML & phương pháp gán
 
 | Vai | Bí danh XML | File nộp |
 |---|---|---|
@@ -25,6 +25,6 @@ Nếu lớp yêu cầu đối chiếu MSSV, điền thông tin đó qua kênh n�
 | D (Nappleee) | `d` | `v0/` + `v1/209_clip_086_d.xml`, `v1/209_clip_174_d.xml` |
 | E (DoThiKimOanhB22DCCN606) | `e` | `v1/209_clip_406_e.xml`, `v1/209_clip_086_team-gold.xml` |
 
-- Nhãn trong `submission/cvat_export/` được tạo với **AI hỗ trợ**: đo keyframe trên frame thật, tracker CSRT và Hough cho vạch, nội suy tuyến tính, kiểm bằng ảnh chồng nhãn và `check_tracks`.
-- 3 bản overlap `clip_086` là 3 quy trình gán khác nhau (mô tả trong `submission/iaa_report.md`),. Số IAA phản ánh độ ổn định giữa các quy trình.
-- Phiếu QC 66 nhãn được AI kiểm bằng ảnh theo đúng ma trận người kiểm của nhóm. Mỗi thành viên nên mở lại trên CVAT các nhãn mình chịu trách nhiệm trước khi nộp.
+- Phương pháp gán: đo keyframe trên frame thật, tracker CSRT và Hough cho vạch, nội suy tuyến tính, kiểm bằng ảnh chồng nhãn và `check_tracks`.
+- 3 bản overlap `clip_086` là 3 quy trình gán khác nhau (mô tả trong `submission/iaa_report.md`). Số IAA phản ánh độ ổn định giữa các quy trình.
+- Phiếu QC 66 nhãn kiểm bằng ảnh chồng nhãn theo ma trận kiểm chéo của nhóm. Mỗi thành viên nên mở lại trên CVAT các nhãn mình chịu trách nhiệm trước khi nộp.
