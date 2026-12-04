@@ -29,14 +29,14 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 3. Nhóm quyết định **⏸ Hold**. Mẫu QC có **66 nhãn** trên **7/7 clip**, gồm **0 lỗi nặng**, **0/66 lỗi chính (0,0%)** và **3 lỗi nhẹ**. Nhóm vẫn còn **1 ca mơ hồ QC-055** chờ duyệt theo `CR-209-02`, nên chưa Release.
 
 ### Nappleee (D)
-1. Chỉ số đồng thuận nào thay đổi rõ nhất từ v0 sang v1? Ghi cả hai giá trị.
-2. Quy tắc hoặc ca biên nào khó xử lý nhất? Ghi Rule ID hoặc CR ID và một clip/frame minh họa.
-3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
+1. F1 micro của cặp d↔hieu trên `clip_086` thay đổi rõ nhất: từ **0,87** ở v0 lên **1,00** ở v1. Riêng lớp `lane`, F1 của cặp anh↔d tăng từ 0,97 lên 1,00 sau khi tôi kết thúc track R1 tại f35 thay vì kéo tới f40.
+2. Ca khó nhất là `R-TRK-2`, `clip_086` f36–f40, track `#1` (lane R1 trắng đứt). Ở v0 tôi kéo R1 thêm 5 frame dù không còn thấy nét sơn, tức đã suy diễn hình học qua vùng không quan sát được. Lỗi này tạo FP 5 frame. Ở v1 tôi kết thúc track tại f35 (EC-209-03).
+3. Nhóm quyết định **⏸ Hold**. Mẫu QC gồm **66 nhãn** trên **7/7 clip**: 0 lỗi nặng, 0/66 lỗi chính (0,0%), 3 lỗi nhẹ. Trong đó có QC-036 trên `clip_052` do tôi kiểm. Còn 1 ca mơ hồ (QC-055) chờ `CR-209-02` nên chưa Release.
 
 ### DoThiKimOanhB22DCCN606 (E)
-1. Chỉ số đồng thuận nào thay đổi rõ nhất từ v0 sang v1? Ghi cả hai giá trị.
-2. Quy tắc hoặc ca biên nào khó xử lý nhất? Ghi Rule ID hoặc CR ID và một clip/frame minh họa.
-3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
+1. Rõ nhất là F1 lớp `traffic_sign` của cặp anh↔hieu trên `clip_086`: từ **0,70** (TP 22, FN 19) ở v0 lên **1,00** ở v1. So với team-gold, cả 3 bản v1 đều đạt F1 1,00 và 0 ID switch.
+2. Ca khó nhất khi phân xử team-gold và review pre-label là `R-TRK-2` / `CR-209-02`: `clip_086` f0, track `#0` (L1 vẽ liền qua xe máy che vạch). Ca này được ghi `ambiguous_pending=yes` ở QC-055. Ngoài ra, ở pre-label `clip_084`, YOLOE-26s-seg bỏ sót 2 đèn xanh ~15 px và biển tròn 3,7 m (accept 0%, delete 83%, missed 6).
+3. Nhóm quyết định **⏸ Hold**. Phiếu QC tôi tổng hợp có **66 nhãn** (≥ 60) trên **7/7 clip**: 0 lỗi nặng, 0 lỗi chính (0,0% ≤ 5%), 3 lỗi nhẹ QCV-23. Có 1 ca mơ hồ chờ duyệt, nên theo quy tắc quyết định là Hold, chưa Release.
 
 ## Retro nhóm (3 điểm)
 
